@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naira Santos - Progressiva a Laser & Micropigmentação | Jaraguá do Sul - SC</title>
+    <meta name="description" content="Especialista em Progressiva a Laser 5D e Micropigmentação em Jaraguá do Sul. Resultados na hora, sem formol. Agende seu horário online!">
+    <meta name="keywords" content="progressiva laser, micropigmentação, sobrancelha fio a fio, Jaraguá do Sul, beleza, cabelo liso, Naira Santos">
+    <meta name="author" content="Naira Santos">
+    <meta property="og:title" content="Naira Santos - Progressiva a Laser & Micropigmentação">
+    <meta property="og:description" content="Transforme seu visual com nossa Progressiva a Laser 5D e Micropigmentação. Resultados profissionais em Jaraguá do Sul!">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <link rel="canonical" href="https://www.nairasantos.com.br">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rose-custom': '#F8E8F5',
+                        'pink-custom': '#F06292',
+                        'pink-dark': '#C2185B'
+                    },
+                    fontFamily: {
+                        'elegant': ['Georgia', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(-45deg, #FF1493, #FF69B4, #FFB6C1, #FFC0CB, #F8BBD9, #FFE4E1);
+            background-size: 600% 600%;
+            animation: gradientShift 6s ease-in-out infinite;
+            position: relative;
+        }
+        
+        .gradient-bg::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 80%, rgba(255, 20, 147, 0.2) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(255, 105, 180, 0.2) 0%, transparent 50%),
+                        radial-gradient(circle at 40% 40%, rgba(255, 182, 193, 0.1) 0%, transparent 50%);
+            animation: floatingBubbles 20s ease-in-out infinite;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            25% { background-position: 100% 100%; }
+            50% { background-position: 100% 50%; }
+            75% { background-position: 0% 100%; }
+        }
+        
+        @keyframes floatingBubbles {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            33% { transform: translateY(-30px) rotate(120deg); }
+            66% { transform: translateY(30px) rotate(240deg); }
+        }
+        
+        .hair-decoration {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hair-decoration::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20c20-10 40 10 60-5s30 25 40 15' stroke='%23F8BBD9' stroke-width='1' fill='none' opacity='0.3'/%3E%3Cpath d='M10 50c25-15 45 5 70-10s25 30 35 20' stroke='%23FFB6C1' stroke-width='1' fill='none' opacity='0.2'/%3E%3Cpath d='M30 80c15-20 35 15 55-5s20 35 30 25' stroke='%23FFC0CB' stroke-width='1' fill='none' opacity='0.3'/%3E%3C/svg%3E") repeat;
+            animation: floatHair 15s linear infinite;
+            pointer-events: none;
+        }
+        
+        @keyframes floatHair {
+            0% { transform: translateX(-100px); }
+            100% { transform: translateX(100vw); }
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .pulse-glow {
+            animation: pulseGlow 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(240, 98, 146, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(240, 98, 146, 0.6); }
+        }
+        
+        .selected-time {
+            background: linear-gradient(135deg, #F06292, #C2185B) !important;
+            color: white !important;
+            transform: scale(1.05);
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        
+        .unavailable-time {
+            background: #E5E5E5 !important;
+            color: #999 !important;
+            text-decoration: line-through !important;
+            cursor: not-allowed !important;
+            opacity: 0.6;
+        }
+        
+        .unavailable-time:hover {
+            background: #E5E5E5 !important;
+            color: #999 !important;
+            transform: none !important;
+        }
+        
+        .agendar-btn {
+            background: linear-gradient(135deg, #00C851, #007E33);
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(0, 200, 81, 0.3);
+            animation: pulseGreen 2s ease-in-out infinite;
+            transform: scale(1.1);
+        }
+        
+        @keyframes pulseGreen {
+            0%, 100% { box-shadow: 0 10px 30px rgba(0, 200, 81, 0.3); }
+            50% { box-shadow: 0 15px 40px rgba(0, 200, 81, 0.6); }
+        }
+        
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+        
+        .scroll-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .before-after-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 1rem;
+        }
+
+        .before-after-container img {
+            transition: transform 0.3s ease;
+        }
+
+        .before-after-container:hover img:first-child {
+            transform: translateX(-100%);
+        }
+
+        .before-after-container:hover img:last-child {
+            transform: translateX(0);
+        }
+
+        .calendar-day {
+            transition: all 0.3s ease;
+        }
+
+        .calendar-day:hover:not(.unavailable) {
+            transform: scale(1.05);
+        }
+
+        .calendar-day.today {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: white;
+            font-weight: bold;
+        }
+
+        .calendar-day.available {
+            background: #F0F9FF;
+            border: 2px solid #0EA5E9;
+            color: #0EA5E9;
+        }
+
+        .calendar-day.selected {
+            background: linear-gradient(135deg, #F06292, #C2185B);
+            color: white;
+        }
+
+        .calendar-day.unavailable {
+            background: #F3F4F6;
+            color: #9CA3AF;
+            cursor: not-allowed;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen">
+    
+    <!-- Seção 1 - Capa com Impacto -->
+    <section class="hair-decoration min-h-screen flex items-center justify-center px-4 py-20">
+        <div class="text-center max-w-4xl mx-auto">
+            <div class="floating mb-8">
+                <div class="w-64 h-64 mx-auto bg-white rounded-full shadow-2xl overflow-hidden mb-8 pulse-glow">
+                    <img src="https://pfst.cf2.poecdn.net/base/image/6f31827fe9955b40d593d905b2842b5b0e698a550a04458417d204f622662522?w=1200&h=1600" 
+                         alt="Naira Santos - Especialista em Progressiva a Laser e Micropigmentação" 
+                         class="w-full h-full object-cover">
+                </div>
+            </div>
+            
+            <h1 class="text-6xl md:text-7xl font-bold text-pink-dark mb-4 drop-shadow-lg">
+                Naira Santos
+            </h1>
+            <p class="text-2xl md:text-3xl text-pink-dark font-elegant mb-2">
+                Especialista em Progressiva a Laser & Micropigmentação
+            </p>
+            <p class="text-xl text-pink-custom font-medium mb-8">
+                📍 Jaraguá do Sul - SC
+            </p>
+            
+            <button onclick="document.getElementById('agendamento').scrollIntoView({behavior: 'smooth'})" 
+                    class="bg-gradient-to-r from-pink-custom to-pink-dark text-white px-12 py-4 rounded-full text-xl font-bold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 pulse-glow">
+                📲 Escolha seu horário e procedimento abaixo
+            </button>
+        </div>
+    </section>
+
+    <!-- Seção 2 - Procedimentos + Valores -->
+    <section class="py-20 px-4" id="procedimentos">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-pink-dark mb-16 scroll-reveal">
+                💇‍♀️ Nossos Procedimentos
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Progressiva a Laser -->
+                <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover-lift scroll-reveal">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🌟</div>
+                        <h3 class="text-2xl font-bold text-pink-dark mb-2">Progressiva a Laser 5D</h3>
+                        <p class="text-gray-600">Resultado na hora | Liso natural, sem frizz</p>
+                    </div>
+                    <div class="space-y-3 text-center">
+                        <p class="text-3xl font-bold text-pink-custom">💰 R$ 280,00</p>
+                        <p class="text-pink-dark">⏱ Duração: até 3 meses</p>
+                        <p class="text-green-600 font-medium">❌ Sem formol</p>
+                    </div>
+                </div>
+
+                <!-- Micropigmentação -->
+                <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl hover-lift scroll-reveal">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">🎯</div>
+                        <h3 class="text-2xl font-bold text-pink-dark mb-2">Micropigmentação de Sobrancelhas</h3>
+                        <p class="text-gray-600">Efeito realista | Técnica fio a fio</p>
+                    </div>
+                    <div class="space-y-3 text-center">
+                        <p class="text-3xl font-bold text-pink-custom">💰 R$ 350,00</p>
+                        <p class="text-pink-dark">📆 Resultado visível na 1ª sessão</p>
+                    </div>
+                </div>
+
+                <!-- Pacote Combo -->
+                <div class="bg-gradient-to-br from-pink-custom to-pink-dark text-white rounded-3xl p-8 shadow-xl hover-lift scroll-reveal">
+                    <div class="text-center mb-6">
+                        <div class="text-6xl mb-4">💎</div>
+                        <h3 class="text-2xl font-bold mb-2">Pacote Micro + Cabelo</h3>
+                        <p>Transformação completa com desconto</p>
+                    </div>
+                    <div class="space-y-3 text-center">
+                        <p class="text-3xl font-bold">💰 R$ 550,00</p>
+                        <p>📌 Atendimento no mesmo dia</p>
+                        <span class="inline-block bg-yellow-400 text-pink-dark px-4 py-2 rounded-full font-bold text-sm">
+                            ECONOMIA DE R$ 80,00!
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3 - Resultados Reais com Fotos -->
+    <section class="py-20 px-4 bg-white/30 backdrop-blur-sm">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-pink-dark mb-16">
+                🖼 Resultados Reais
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- Progressiva - Antes e Depois -->
+                <div class="bg-white rounded-3xl p-6 shadow-xl hover-lift">
+                    <h3 class="text-2xl font-bold text-pink-dark text-center mb-4">🌟 Progressiva a Laser</h3>
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <div class="text-center">
+                            <p class="font-bold text-gray-700 mb-2">ANTES</p>
+                            <div class="aspect-square rounded-2xl overflow-hidden">
+                                <img src="https://pfst.cf2.poecdn.net/base/image/ff740edd93b4115cc82f91ba39fbcc260006811f6f8bdbd5dac709b0c012f184?w=1200&h=1600" 
+                                     alt="Cabelo antes da progressiva - com frizz" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <p class="font-bold text-green-600 mb-2">DEPOIS</p>
+                            <div class="aspect-square rounded-2xl overflow-hidden">
+                                <img src="https://pfst.cf2.poecdn.net/base/image/561bc16a2d70e3a2e6ea00785edce46eb7462ec47616783768f1c145f9a4749b?w=1200&h=1600" 
+                                     alt="Cabelo depois da progressiva - liso e brilhante" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-gray-600 italic">"Resultado na hora - Cabelo liso, brilhante e saudável!"</p>
+                </div>
+
+                <!-- Micropigmentação -->
+                <div class="bg-white rounded-3xl p-6 shadow-xl hover-lift">
+                    <h3 class="text-2xl font-bold text-pink-dark text-center mb-4">🎯 Micropigmentação</h3>
+                    <div class="aspect-square rounded-2xl overflow-hidden mb-4">
+                        <img src="https://pfst.cf2.poecdn.net/base/image/be7e7381a14fb1423b3e207a00f9effb6ed77c82b431ca96ca89c9f29d730c2c?w=1266&h=953" 
+                             alt="Resultado da micropigmentação de sobrancelhas" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-center text-gray-600 italic">"Sobrancelha fio a fio com resultado natural e perfeito!"</p>
+                </div>
+            </div>
+
+            <!-- Depoimentos com fotos -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl p-6 shadow-xl hover-lift">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-custom rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-pink-dark">Maria Silva</h4>
+                            <div class="text-yellow-500">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Resultado incrível! Meu cabelo ficou liso e brilhante exatamente como na foto. A Naira é muito profissional!"</p>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 shadow-xl hover-lift">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-custom rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-pink-dark">Ana Costa</h4>
+                            <div class="text-yellow-500">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"A micropigmentação ficou perfeita! Sobrancelhas naturais e lindas, igualzinha a foto do site. Super recomendo!"</p>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 shadow-xl hover-lift">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-custom rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-pink-dark">Carla Santos</h4>
+                            <div class="text-yellow-500">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Fiz o pacote completo e foi a melhor decisão! Me sinto renovada e confiante!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4 - Agendamento com Calendário Dinâmico -->
+    <section class="py-20 px-4" id="agendamento">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-pink-dark mb-8">
+                📅 Agendamento Simples
+            </h2>
+            <p class="text-xl text-center text-pink-dark mb-12">
+                Escolha abaixo seu horário disponível e procedimento.<br>
+                Depois, clique no botão para confirmar no WhatsApp.
+            </p>
+            
+            <!-- Seleção de Procedimento -->
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl mb-8">
+                <h3 class="text-2xl font-bold text-pink-dark mb-6 text-center">Escolha seu Procedimento</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <button onclick="selectProcedure('Progressiva a Laser', 'R$ 280,00')" 
+                            class="procedure-btn p-4 border-2 border-pink-custom rounded-2xl text-center hover:bg-pink-custom hover:text-white transition-all duration-300">
+                        <div class="text-3xl mb-2">🌟</div>
+                        <div class="font-bold">Progressiva a Laser</div>
+                        <div class="text-sm">R$ 280,00</div>
+                    </button>
+                    <button onclick="selectProcedure('Micropigmentação', 'R$ 350,00')" 
+                            class="procedure-btn p-4 border-2 border-pink-custom rounded-2xl text-center hover:bg-pink-custom hover:text-white transition-all duration-300">
+                        <div class="text-3xl mb-2">🎯</div>
+                        <div class="font-bold">Micropigmentação</div>
+                        <div class="text-sm">R$ 350,00</div>
+                    </button>
+                    <button onclick="selectProcedure('Pacote Completo', 'R$ 550,00')" 
+                            class="procedure-btn p-4 border-2 border-pink-custom rounded-2xl text-center hover:bg-pink-custom hover:text-white transition-all duration-300">
+                        <div class="text-3xl mb-2">💎</div>
+                        <div class="font-bold">Pacote Completo</div>
+                        <div class="text-sm">R$ 550,00</div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Calendário Dinâmico -->
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl mb-8">
+                <h3 class="text-2xl font-bold text-pink-dark mb-6 text-center">Escolha uma Data</h3>
+                <div id="calendar-container" class="grid grid-cols-7 gap-2 mb-6">
+                    <!-- Calendário será gerado por JavaScript -->
+                </div>
+                <div class="flex flex-wrap justify-center gap-4 text-sm">
+                    <div class="flex items-center">
+                        <div class="w-4 h-4 bg-yellow-400 rounded mr-2"></div>
+                        <span>Hoje</span>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-4 h-4 bg-blue-100 border-2 border-blue-500 rounded mr-2"></div>
+                        <span>Disponível</span>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-4 h-4 bg-gray-300 rounded mr-2"></div>
+                        <span>Indisponível</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Horários Disponíveis -->
+            <div id="horarios-container" class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl mb-8" style="display: none;">
+                <h3 class="text-2xl font-bold text-pink-dark mb-6 text-center">Horários Disponíveis</h3>
+                <div id="horarios-grid" class="grid grid-cols-4 gap-3">
+                    <!-- Horários serão gerados por JavaScript -->
+                </div>
+            </div>
+
+            <!-- Botão AGENDAR que aparece quando tem procedimento + data + horário -->
+            <div id="agendamento-confirmacao" class="text-center mb-8" style="display: none;">
+                <div class="bg-green-50 border-2 border-green-200 rounded-3xl p-6 mb-4">
+                    <p class="text-green-800 font-medium mb-4" id="resumo-agendamento"></p>
+                    <button onclick="agendarDireto()" 
+                            class="agendar-btn px-8 py-4 rounded-full text-xl font-bold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
+                        <i class="fas fa-calendar-check mr-2"></i>
+                        AGENDAR AGORA
+                    </button>
+                    <p class="text-sm text-gray-600 mt-2">Clique para confirmar seu agendamento via WhatsApp</p>
+                </div>
+            </div>
+
+            <!-- Condições Especiais -->
+            <div class="bg-gradient-to-r from-yellow-100 to-yellow-200 rounded-3xl p-6 mb-8">
+                <h3 class="text-xl font-bold text-pink-dark mb-4 text-center">🎁 Condições Especiais</h3>
+                <div class="grid md:grid-cols-2 gap-4 text-center">
+                    <div class="bg-white/70 rounded-2xl p-4">
+                        <div class="text-2xl mb-2">✨</div>
+                        <div class="font-bold text-pink-dark">Nova cliente: 10% OFF</div>
+                    </div>
+                    <div class="bg-white/70 rounded-2xl p-4">
+                        <div class="text-2xl mb-2">👭</div>
+                        <div class="font-bold text-pink-dark">Indicação confirmada: brinde exclusivo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5 - Instruções e WhatsApp -->
+    <section class="py-20 px-4 bg-white/30 backdrop-blur-sm">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-pink-dark mb-8">✅ Confirme seu Agendamento</h2>
+            <p class="text-xl text-pink-dark mb-8">
+                Depois de escolher o horário e procedimento acima, clique no botão abaixo e envie a mensagem automática:
+            </p>
+            
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl mb-8">
+                <div class="text-left bg-green-100 rounded-2xl p-6 mb-6">
+                    <i class="fab fa-whatsapp text-green-600 text-2xl mb-2"></i>
+                    <p class="text-gray-700 italic" id="whatsapp-message">
+                        "Oi, Naira! Gostaria de agendar um horário. Por favor, me ajude a escolher o melhor dia e procedimento! ✨"
+                    </p>
+                </div>
+                
+                <button onclick="sendWhatsApp()" 
+                        class="bg-green-500 hover:bg-green-600 text-white px-12 py-4 rounded-full text-xl font-bold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 pulse-glow">
+                    <i class="fab fa-whatsapp mr-2"></i>
+                    CONFIRMAR NO WHATSAPP AGORA
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 6 - CTA Final -->
+    <section class="py-20 px-4 hair-decoration">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-pink-dark mb-8">
+                💖 Sua autoestima começa no cabelo
+            </h2>
+            <p class="text-2xl text-pink-dark mb-12 font-elegant">
+                Agende agora, se sinta poderosa e venha brilhar com a gente!
+            </p>
+            
+            <button onclick="document.getElementById('agendamento').scrollIntoView({behavior: 'smooth'})" 
+                    class="bg-gradient-to-r from-pink-custom to-pink-dark text-white px-16 py-6 rounded-full text-2xl font-bold shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-300 pulse-glow floating">
+                🌟 QUERO MEU HORÁRIO AGORA
+            </button>
+        </div>
+    </section>
+
+    <!-- Seção Informações e Localização -->
+    <section class="py-16 px-4 bg-white/40 backdrop-blur-sm">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-pink-dark mb-12">📍 Informações e Contato</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Informações de Contato -->
+                <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl">
+                    <h3 class="text-2xl font-bold text-pink-dark mb-6 flex items-center">
+                        <i class="fas fa-phone mr-3"></i>
+                        Contato
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fab fa-whatsapp text-green-500 text-xl mr-3"></i>
+                            <span>+55 47 9969-7721</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-pink-custom text-xl mr-3"></i>
+                            <span>Jaraguá do Sul - SC</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="far fa-clock text-pink-custom text-xl mr-3"></i>
+                            <div>
+                                <div>Segunda a Sexta</div>
+                                <div class="text-sm text-gray-600">8h às 19h</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diferenciais -->
+                <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl">
+                    <h3 class="text-2xl font-bold text-pink-dark mb-6 flex items-center">
+                        <i class="fas fa-star mr-3"></i>
+                        Nossos Diferenciais
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Produtos de alta qualidade</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Profissional certificada</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Ambiente acolhedor e feminino</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Resultados garantidos</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span>Técnicas inovadoras</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pink-dark text-white py-8 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-2xl font-bold mb-4">Naira Santos</h3>
+            <p class="mb-2">Especialista em Progressiva a Laser & Micropigmentação</p>
+            <p class="mb-4">📍 Jaraguá do Sul - SC | 📱 +55 47 9969-7721</p>
+            
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://wa.me/5547999697721" target="_blank" class="text-white hover:text-green-300 transition-colors" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                </a>
+                <a href="#" target="_blank" class="text-white hover:text-pink-200 transition-colors" aria-label="Instagram">
+                    <i class="fab fa-instagram text-2xl"></i>
+                </a>
+                <a href="#" target="_blank" class="text-white hover:text-pink-200 transition-colors" aria-label="Facebook">
+                    <i class="fab fa-facebook text-2xl"></i>
+                </a>
+            </div>
+            
+            <div class="border-t border-pink-300 pt-4">
+                <p class="text-sm opacity-75">
+                    © 2024 Naira Santos. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Variáveis para armazenar seleções
+        let selectedProcedure = '';
+        let selectedPrice = '';
+        let selectedDate = '';
+        let selectedDateFormatted = '';
+        let selectedTime = '';
+
+        // Função para gerar calendário dinâmico
+        function generateCalendar() {
+            const calendarContainer = document.getElementById('calendar-container');
+            const today = new Date();
+            const currentMonth = today.getMonth();
+            const currentYear = today.getFullYear();
+            
+            // Cabeçalho do calendário
+            const daysOfWeek = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+            const monthNames = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho',
+                               'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
+            
+            // Limpar container
+            calendarContainer.innerHTML = '';
+            
+            // Adicionar título do mês
+            const monthTitle = document.createElement('div');
+            monthTitle.className = 'col-span-7 text-center font-bold text-lg text-pink-dark mb-4';
+            monthTitle.textContent = `${monthNames[currentMonth]} ${currentYear}`;
+            calendarContainer.appendChild(monthTitle);
+            
+            // Adicionar cabeçalho dos dias da semana
+            daysOfWeek.forEach(day => {
+                const dayHeader = document.createElement('div');
+                dayHeader.className = 'text-center font-semibold text-gray-600 py-2';
+                dayHeader.textContent = day;
+                calendarContainer.appendChild(dayHeader);
+            });
+            
+            // Calcular primeiro dia do mês e quantidade de dias
+            const firstDay = new Date(currentYear, currentMonth, 1).getDay();
+            const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+            
+            // Adicionar células vazias para o início do mês
+            for (let i = 0; i < firstDay; i++) {
+                const emptyCell = document.createElement('div');
+                calendarContainer.appendChild(emptyCell);
+            }
+            
+            // Adicionar dias do mês
+            for (let day = 1; day <= daysInMonth; day++) {
+                const dayElement = document.createElement('button');
+                const currentDate = new Date(currentYear, currentMonth, day);
+                const dayOfWeek = currentDate.getDay();
+                
+                dayElement.className = 'calendar-day p-3 rounded-lg text-center font-medium';
+                dayElement.textContent = day;
+                
+                // Verificar se é hoje
+                if (day === today.getDate() && currentMonth === today.getMonth() && currentYear === today.getFullYear()) {
+                    dayElement.classList.add('today');
+                }
+                // Verificar se é dia útil (Segunda a Sexta) e futuro
+                else if (dayOfWeek >= 1 && dayOfWeek <= 5 && currentDate >= today) {
+                    dayElement.classList.add('available');
+                    dayElement.onclick = () => selectDate(currentDate, day, currentMonth, currentYear);
+                }
+                // Fins de semana e dias passados
+                else {
+                    dayElement.classList.add('unavailable');
+                }
+                
+                calendarContainer.appendChild(dayElement);
+            }
+        }
+
+        // Função para selecionar data
+        function selectDate(date, day, month, year) {
+            selectedDate = date;
+            selectedDateFormatted = `${day.toString().padStart(2, '0')}/${(month + 1).toString().padStart(2, '0')}/${year}`;
+            
+            // Remove seleção anterior
+            document.querySelectorAll('.calendar-day').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            
+            // Adiciona seleção atual
+            event.target.classList.add('selected');
+            
+            // Mostrar horários disponíveis
+            showAvailableHours(date);
+            updateWhatsAppMessage();
+        }
+
+        // Função para mostrar horários disponíveis
+        function showAvailableHours(date) {
+            const horariosContainer = document.getElementById('horarios-container');
+            const horariosGrid = document.getElementById('horarios-grid');
+            
+            // Horários disponíveis (8h às 18h30, intervalos de 30min, sem 12h)
+            const horarios = [];
+            for (let hour = 8; hour <= 18; hour++) {
+                if (hour !== 12) { // Pular horário do almoço
+                    horarios.push(`${hour}h`);
+                    if (hour < 18) {
+                        horarios.push(`${hour}h30`);
+                    }
+                }
+            }
+            
+            // Limpar grid
+            horariosGrid.innerHTML = '';
+            
+            // Adicionar botões de horário
+            horarios.forEach(horario => {
+                const button = document.createElement('button');
+                button.className = 'time-btn px-4 py-3 border-2 border-pink-custom rounded-xl hover:bg-pink-custom hover:text-white transition-all duration-300 text-sm font-medium';
+                button.textContent = horario;
+                button.onclick = () => selectTime(horario);
+                horariosGrid.appendChild(button);
+            });
+            
+            // Mostrar container de horários
+            horariosContainer.style.display = 'block';
+        }
+
+        // Função para selecionar horário
+        function selectTime(time) {
+            selectedTime = time;
+            
+            // Remove seleção anterior
+            document.querySelectorAll('.time-btn').forEach(btn => {
+                btn.classList.remove('selected-time');
+            });
+            
+            // Adiciona seleção atual
+            event.target.classList.add('selected-time');
+            
+            updateWhatsAppMessage();
+        }
+
+        // Função para selecionar procedimento
+        function selectProcedure(procedure, price) {
+            selectedProcedure = procedure;
+            selectedPrice = price;
+            
+            // Remove seleção anterior
+            document.querySelectorAll('.procedure-btn').forEach(btn => {
+                btn.classList.remove('selected-time');
+            });
+            
+            // Adiciona seleção atual
+            event.target.closest('.procedure-btn').classList.add('selected-time');
+            
+            updateWhatsAppMessage();
+        }
+
+        // Função para atualizar mensagem do WhatsApp e mostrar botão AGENDAR
+        function updateWhatsAppMessage() {
+            const messageElement = document.getElementById('whatsapp-message');
+            const agendamentoDiv = document.getElementById('agendamento-confirmacao');
+            const resumoElement = document.getElementById('resumo-agendamento');
+            
+            if (selectedProcedure && selectedDateFormatted && selectedTime) {
+                messageElement.textContent = `"Oi, Naira! Marquei para ${selectedTime} no dia ${selectedDateFormatted} o procedimento ${selectedProcedure} (${selectedPrice}) ✨"`;
+                
+                // Mostrar o botão AGENDAR AGORA
+                resumoElement.innerHTML = `
+                    <span class="text-lg">📅 <strong>${selectedDateFormatted} às ${selectedTime}</strong></span><br>
+                    <span class="text-lg">💄 <strong>${selectedProcedure}</strong> - ${selectedPrice}</span>
+                `;
+                agendamentoDiv.style.display = 'block';
+                agendamentoDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else {
+                agendamentoDiv.style.display = 'none';
+                
+                if (selectedProcedure) {
+                    messageElement.textContent = `"Oi, Naira! Gostaria de agendar ${selectedProcedure} (${selectedPrice}). Qual horário você tem disponível? ✨"`;
+                } else {
+                    messageElement.textContent = `"Oi, Naira! Gostaria de agendar um horário. Por favor, me ajude a escolher o melhor dia e procedimento! ✨"`;
+                }
+            }
+        }
+
+        // Função para agendar direto (botão verde)
+        function agendarDireto() {
+            if (selectedProcedure && selectedDateFormatted && selectedTime) {
+                const message = `Oi, Naira! Confirmando meu agendamento para ${selectedTime} no dia ${selectedDateFormatted} - ${selectedProcedure} (${selectedPrice}) ✨`;
+                const encodedMessage = encodeURIComponent(message);
+                const whatsappURL = `https://wa.me/5547999697721?text=${encodedMessage}`;
+                
+                // Abrir WhatsApp
+                window.open(whatsappURL, '_blank');
+                
+                // Marcar horário como indisponível
+                marcarHorarioIndisponivel(selectedTime);
+                
+                // Mostrar mensagem de confirmação
+                mostrarConfirmacaoAgendamento();
+            }
+        }
+
+        // Função para marcar horário como indisponível
+        function marcarHorarioIndisponivel(horario) {
+            document.querySelectorAll('.time-btn').forEach(btn => {
+                if (btn.textContent === horario) {
+                    btn.classList.add('unavailable-time');
+                    btn.onclick = null;
+                    btn.innerHTML = `${horario} <span class="text-xs">(OCUPADO)</span>`;
+                }
+            });
+        }
+
+        // Função para mostrar confirmação de agendamento
+        function mostrarConfirmacaoAgendamento() {
+            const agendamentoDiv = document.getElementById('agendamento-confirmacao');
+            agendamentoDiv.innerHTML = `
+                <div class="bg-green-100 border-2 border-green-300 rounded-3xl p-6 mb-4">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">✅</div>
+                        <h3 class="text-2xl font-bold text-green-800 mb-2">Agendamento Realizado!</h3>
+                        <p class="text-green-700 mb-4">
+                            Seu WhatsApp foi aberto para confirmar com a Naira!<br>
+                            <strong>${selectedDateFormatted} às ${selectedTime} - ${selectedProcedure}</strong>
+                        </p>
+                        <button onclick="resetarSelecoes()" 
+                                class="bg-pink-custom text-white px-6 py-3 rounded-full font-bold hover:bg-pink-dark transition-all duration-300">
+                            Fazer Novo Agendamento
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Função para resetar seleções
+        function resetarSelecoes() {
+            selectedProcedure = '';
+            selectedPrice = '';
+            selectedDate = '';
+            selectedDateFormatted = '';
+            selectedTime = '';
+            
+            // Remove todas as seleções visuais
+            document.querySelectorAll('.procedure-btn').forEach(btn => {
+                btn.classList.remove('selected-time');
+            });
+            document.querySelectorAll('.calendar-day').forEach(btn => {
+                btn.classList.remove('selected');
+            });
+            document.querySelectorAll('.time-btn').forEach(btn => {
+                if (!btn.classList.contains('unavailable-time')) {
+                    btn.classList.remove('selected-time');
+                }
+            });
+            
+            // Esconder elementos
+            document.getElementById('agendamento-confirmacao').style.display = 'none';
+            document.getElementById('horarios-container').style.display = 'none';
+            
+            // Resetar mensagem do WhatsApp
+            updateWhatsAppMessage();
+        }
+
+        // Função para enviar WhatsApp
+        function sendWhatsApp() {
+            let message = '';
+            
+            if (selectedProcedure && selectedDateFormatted && selectedTime) {
+                message = `Oi, Naira! Marquei para ${selectedTime} no dia ${selectedDateFormatted} o procedimento ${selectedProcedure} (${selectedPrice}) ✨`;
+            } else if (selectedProcedure) {
+                message = `Oi, Naira! Gostaria de agendar ${selectedProcedure} (${selectedPrice}). Qual horário você tem disponível? ✨`;
+            } else {
+                message = `Oi, Naira! Gostaria de agendar um horário. Por favor, me ajude a escolher o melhor dia e procedimento! ✨`;
+            }
+            
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappURL = `https://wa.me/5547999697721?text=${encodedMessage}`;
+            
+            window.open(whatsappURL, '_blank');
+        }
+
+        // Inicializar quando a página carregar
+        document.addEventListener('DOMContentLoaded', function() {
+            // Gerar calendário
+            generateCalendar();
+            
+            // Inicializar animações GSAP
+            gsap.registerPlugin(ScrollTrigger);
+            
+            // Animações para elementos scroll-reveal
+            gsap.utils.toArray('.scroll-reveal').forEach((element) => {
+                gsap.fromTo(element, 
+                    {
+                        opacity: 0,
+                        y: 50,
+                        scale: 0.9
+                    },
+                    {
+                        opacity: 1,
+                        y: 0,
+                        scale: 1,
+                        duration: 0.8,
+                        ease: "power2.out",
+                        scrollTrigger: {
+                            trigger: element,
+                            start: "top 80%",
+                            end: "bottom 20%",
+                            toggleActions: "play none none reverse"
+                        }
+                    }
+                );
+            });
+
+            // Animação especial para cartões
+            gsap.utils.toArray('.hover-lift').forEach((card, index) => {
+                gsap.fromTo(card, 
+                    {
+                        opacity: 0,
+                        y: 60,
+                        rotationY: 15
+                    },
+                    {
+                        opacity: 1,
+                        y: 0,
+                        rotationY: 0,
+                        duration: 1,
+                        delay: index * 0.2,
+                        ease: "back.out(1.7)",
+                        scrollTrigger: {
+                            trigger: card,
+                            start: "top 85%",
+                            toggleActions: "play none none reverse"
+                        }
+                    }
+                );
+            });
+        });
+
+        // Detectar modo escuro
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+    </script>
+</body>
+</html>
